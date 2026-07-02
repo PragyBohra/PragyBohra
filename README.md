@@ -25,17 +25,17 @@ Here are some ideas to get you started:
 
 ### About Me
 
-- B.Tech Computer Science @ IIT Mandi
+- B.Tech Electrical Engineering @ IIT Mandi
 - I’m currently interested in Deep learning
-- Reach me: [ostwal.work@gmail.com](mailto:ostwal.work@gmail.com)
+- Reach me: [bohra.work@gmail.com](mailto:bohra.work@gmail.com)
 
 ---
 
 ### Tech Stack & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,qt,linux,pytorch,opencv,react,nodejs" /><br>
-  <img src="https://skillicons.dev/icons?i=docker,js,git,postman,mongodb,expressjs,bash" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,linux,pytorch,opencv,react" /><br>
+  <img src="https://skillicons.dev/icons?i=docker,js,git,mongodb" />
 </p>
 
 ---
@@ -60,4 +60,4 @@ Here are some ideas to get you started:
 -->
 
 Let's Connect
-<p align="center"> <a href="mailto:ostwal.work@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white"/></a> <a href="https://linkedin.com/in/bhavikostwal"><img src="https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin&logoColor=white"/></a> </p>
+<p align="center"> <a href="mailto:bohra.work@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white"/></a> <a href="https://www.linkedin.com/in/pragy-bohra-069459339/"><img src="https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin&logoColor=white"/></a> </p>
