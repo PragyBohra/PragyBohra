@@ -43,9 +43,9 @@ Here are some ideas to get you started:
 ### GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bhavikostwal&show_icons=true&rank_icon=github&theme=transparent&count_private=true&hide_border=true" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=bhavikostwal&theme=transparent&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhavikostwal&layout=compact&theme=transparent&hide_border=true&langs_count=8" width="35%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=PragyBohra&show_icons=true&rank_icon=github&theme=transparent&count_private=true&hide_border=true" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=PragyBohra&theme=transparent&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PragyBohra&layout=compact&theme=transparent&hide_border=true&langs_count=8" width="35%" />
 </p>
 
 
