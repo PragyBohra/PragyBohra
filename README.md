@@ -25,7 +25,7 @@ Here are some ideas to get you started:
 
 - B.Tech Electrical Engineering @ IIT Mandi
 - I’m currently interested in Deep learning
-- Reach me: [bohra.work@gmail.com](mailto:bohra.work@gmail.com)
+- Reach me: [pragybohra54375437@gmail.com](mailto:pragybohra54375437@gmail.com), [bohra.work@gmail.com](mailto:bohra.work@gmail.com)
 
 ---
 
@@ -33,7 +33,7 @@ Here are some ideas to get you started:
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,cpp,linux,pytorch,opencv,react" /><br>
-  <img src="https://skillicons.dev/icons?i=docker,js,git,mongodb" />
+  <img src="https://skillicons.dev/icons?i=docker,js,git,mongodb,html,css" />
 </p>
 
 ---
