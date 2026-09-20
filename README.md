@@ -57,5 +57,5 @@ Here are some ideas to get you started:
 ---
 -->
 
-Let's Connect
+Let's Connect 😊
 <p align="center"> <a href="mailto:bohra.work@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white"/></a> <a href="https://www.linkedin.com/in/pragy-bohra-069459339/"><img src="https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin&logoColor=white"/></a> </p>
